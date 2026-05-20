@@ -22,7 +22,7 @@ from reportlab.lib.pagesizes import letter
 # GROQ CONFIG
 # =====================================================
 
-GROQ_API_KEY = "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"
+GROQ_API_KEY = ""
 
 GROQ_MODEL = "openai/gpt-oss-120b"
 

@@ -30,7 +30,7 @@ from reportlab.lib.pagesizes import letter
 # GROQ API KEY
 # =========================================================
 
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = ""
 
 # =========================================================
 # CREATE LLM

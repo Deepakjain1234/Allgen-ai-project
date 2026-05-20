@@ -36,7 +36,7 @@ from semantic_kernel.contents.chat_history import ChatHistory
 # OPENAI API KEY
 # =========================================================
 
-os.environ["OPENAI_API_KEY"] = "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"
+os.environ["OPENAI_API_KEY"] = ""
 
 # =========================================================
 # CREATE KERNEL
