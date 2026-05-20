@@ -15,15 +15,15 @@ from dotenv import load_dotenv
 load_dotenv()
 ## load the GROQ API Key
 os.environ['OPENAI_API_KEY']=os.getenv("OPENAI_API_KEY")
-os.environ['GROQ_API_KEY']=os.getenv("GROQ_API_KEY")
-groq_api_key=os.getenv("GROQ_API_KEY")
+os.environ['']=os.getenv("")
+=os.getenv("")
 
 ## If you do not have open AI key use the below Huggingface embedding
 os.environ['HF_TOKEN']=os.getenv("HF_TOKEN")
 from langchain_huggingface import HuggingFaceEmbeddings
 embeddings=HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 
-llm=ChatGroq(groq_api_key=groq_api_key,model_name="Llama3-8b-8192")
+llm=ChatGroq(=,model_name="Llama3-8b-8192")
 
 prompt=ChatPromptTemplate.from_template(
     """

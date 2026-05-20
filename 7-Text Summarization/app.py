@@ -17,7 +17,7 @@ st.set_page_config(page_title="LangChain: Summarize Text", page_icon="🦜")
 st.title("🦜 LangChain: Summarize Text From YT or Website")
 
 with st.sidebar:
-    groq_api_key = st.text_input("Groq API Key", type="password")
+     = st.text_input("Groq API Key", type="password")
 
 url = st.text_input("Enter URL")
 
@@ -26,7 +26,7 @@ url = st.text_input("Enter URL")
 # -----------------------------
 llm = ChatGroq(
     model="llama-3.1-8b-instant",
-    groq_api_key=groq_api_key
+    =
 )
 
 prompt = PromptTemplate.from_template("""
@@ -78,7 +78,7 @@ def safe_invoke(chain, input_data, max_retries=5):
 # -----------------------------
 if st.button("Summarize"):
 
-    if not groq_api_key or not url:
+    if not  or not url:
         st.error("Please enter API key and URL")
 
     elif not validators.url(url):

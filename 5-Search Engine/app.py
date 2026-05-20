@@ -87,7 +87,7 @@ if prompt := st.chat_input("Ask something..."):
 
     # ✅ FIXED MODEL (ONLY CHANGE)
     llm = ChatGroq(
-        groq_api_key=api_key,
+        =api_key,
         model_name="meta-llama/llama-4-scout-17b-16e-instruct"   # ✅ CORRECT
     )
 

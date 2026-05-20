@@ -15,12 +15,12 @@ from langchain_core.runnables import RunnablePassthrough
 
 # Load environment variables
 load_dotenv()
-os.environ["GROQ_API_KEY"] = os.getenv("GROQ_API_KEY")
+os.environ[""] = os.getenv("")
 
 # Initialize LLM (Groq)
 llm = ChatGroq(
     model_name="openai/gpt-oss-120b",
-    groq_api_key=os.getenv("GROQ_API_KEY")
+    =os.getenv("")
 )
 
 # Prompt Template
